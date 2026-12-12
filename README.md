@@ -10,6 +10,7 @@ Licence de mathématiques, Sorbonne Université. Passionné par le cerveau et le
 |---|---|---|
 | [**Hawkes : neurones et marchés**](https://github.com/hamelayen-create/hawkes-neurones-marches) | Probabilités · neurosciences · microstructure | Processus auto-excitant estimé par maximum de vraisemblance (codé à la main, en O(N)). Sur une heure de transactions BTC/USDT : mémoire à trois échelles (4 ms, 53 ms, 3 s) et taux de branchement 0,87. Sur 5 000 neurones simulés, ce taux passe de 0 à 0,83 selon le nombre de neurones observés. |
 | [**Échecs : temps de réflexion et diffusion**](https://github.com/hamelayen-create/echecs-diffusion-decision) | Sciences cognitives · probabilités | Modèle de diffusion de Ratcliff ajusté sur 515 000 coups Lichess. Le niveau agit sur la vitesse d'accumulation (×3 entre moins de 1 200 et 1 800–2 100 Elo, à temps égal), la cadence sur le seuil de décision (×2 entre 1 et 10 minutes). |
+| [**Poker : équilibre de Nash et prix de l'exploitation**](https://github.com/hamelayen-create/poker-cfr) | Théorie des jeux · apprentissage en ligne | Minimisation du regret (CFR, CFR+, DCFR) codée à la main : solution exacte de Kuhn retrouvée, Leduc hold'em résolu à 0,005 millijeton près. Contre un adversaire connu, la réponse de Nash restreinte capture 70 % du gain maximal en ne risquant que 0,01 jeton par main. |
 | [**Options exotiques par Monte-Carlo**](https://github.com/hamelayen-create/options-exotiques-monte-carlo) | Finance quantitative | Mémoire de 25 pages sur le call asiatique et le call down-and-out. La variable de contrôle de Kemna–Vorst divise la variance par 1 298 : un million de trajectoires suffisent là où le Monte-Carlo naïf en demanderait 1,3 milliard. |
 | [**Simulation de neurones**](https://github.com/hamelayen-create/simulation-neurones) | Maths · neurosciences | Neurone de Hodgkin-Huxley : seuil de décharge à 6,26 µA/cm², saut direct à 49 Hz (type II). Réseau de 5 000 neurones à impulsions : la fréquence passe de 314 à 17 Hz quand l'inhibition augmente. |
 | [**Maths appliquées L3/M1**](https://github.com/hamelayen-create/maths-appliquees-l3-m1) | Finance · physique · informatique | Neuf projets avec code, tests et figures : Black–Scholes, Markowitz, volatilité implicite, EDP, Schrödinger, PageRank. |
@@ -24,5 +25,5 @@ Licence de mathématiques, Sorbonne Université. Passionné par le cerveau et le
 - **Python** : NumPy, SciPy, pandas, scikit-learn, Matplotlib, pytest
 - **Probabilités et statistiques** : simulation de Monte-Carlo, réduction de variance, processus de Poisson et de Hawkes, maximum de vraisemblance
 - **Finance quantitative** : Black–Scholes, volatilité implicite, options exotiques, Markowitz
-- **Machine learning** : classification, validation croisée
+- **Machine learning** : classification, validation croisée, apprentissage en ligne (minimisation du regret), théorie des jeux
 - **Modélisation** : équations différentielles (EDO et EDP), méthodes numériques, optimisation
