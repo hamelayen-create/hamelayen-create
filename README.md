@@ -6,21 +6,21 @@ Licence de mathématiques, Sorbonne Université. Passionné par le cerveau et le
 
 ### Projets
 
-| Projet | Domaine | Résultat |
+| Projet | Domaine | En bref |
 |---|---|---|
+| [**Options exotiques par Monte-Carlo**](https://github.com/hamelayen-create/options-exotiques-monte-carlo) | Finance quantitative | Mémoire de 25 pages : call asiatique et call down-and-out, réduction de variance (variables antithétiques, variable de contrôle de Kemna–Vorst, échantillonnage préférentiel). |
 | [**Simulation de neurones**](https://github.com/hamelayen-create/simulation-neurones) | Maths · neurosciences | Neurone de Hodgkin-Huxley : seuil de décharge à 6,26 µA/cm², saut direct à 49 Hz (type II). Réseau de 5 000 neurones à impulsions : la fréquence passe de 314 à 17 Hz quand l'inhibition augmente. |
-| [**Décodeur EEG main gauche / main droite**](https://github.com/hamelayen-create/decodeur-eeg) | Neurosciences · machine learning | *En cours, janvier 2027.* Deviner à partir de l'EEG la main qu'une personne imagine bouger (CSP + LDA / SVM, données PhysioNet). |
-| [**Analyse de portefeuille**](https://github.com/hamelayen-create/analyse-portefeuille) | Finance quantitative | *En cours, janvier 2027.* Frontière de Markowitz, VaR par Monte-Carlo, backtest et application Streamlit en ligne. |
+| [**Maths appliquées L3/M1**](https://github.com/hamelayen-create/maths-appliquees-l3-m1) | Finance · physique · informatique | Neuf projets avec code, tests et figures : Black–Scholes, Markowitz, volatilité implicite, EDP, Schrödinger, PageRank. |
 
-### Autres travaux de probabilités numériques et de mathématiques appliquées
+### En cours (janvier 2027)
 
-- [Maths appliquées L3/M1](https://github.com/hamelayen-create/maths-appliquees-l3-m1) — Black–Scholes, Markowitz, volatilité implicite, EDP, Schrödinger, PageRank
-- [Options exotiques, Monte-Carlo](https://github.com/hamelayen-create/options-exotiques-monte-carlo) — mémoire, scripts et figures
+- [**Décodeur EEG main gauche / main droite**](https://github.com/hamelayen-create/decodeur-eeg) : deviner à partir de l'EEG la main qu'une personne imagine bouger (CSP + LDA / SVM, données PhysioNet).
+- [**Analyse de portefeuille**](https://github.com/hamelayen-create/analyse-portefeuille) : prolonge le projet Markowitz avec des données réelles, la VaR et la CVaR par Monte-Carlo, et une application Streamlit en ligne.
 
 ### Compétences
 
 - **Python** : NumPy, SciPy, pandas, scikit-learn, Matplotlib, pytest
-- **Probabilités et statistiques** : simulation de Monte-Carlo, processus de Poisson, mesures de variabilité
+- **Probabilités et statistiques** : simulation de Monte-Carlo, réduction de variance, processus de Poisson
 - **Finance quantitative** : Black–Scholes, volatilité implicite, options exotiques, Markowitz
 - **Machine learning** : classification, validation croisée
 - **Modélisation** : équations différentielles (EDO et EDP), méthodes numériques, optimisation
